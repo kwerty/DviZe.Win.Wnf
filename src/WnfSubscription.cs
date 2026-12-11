@@ -22,7 +22,7 @@ internal class WnfSubscription : Worker, IDisposable
         this.stateName = stateName;
         this.currentChangeStamp = currentChangeStamp;
         this.callback = callback;
-        logger = loggerFactory.CreateLogger(GetType().Name);
+        logger = loggerFactory.CreateLogger(GetType());
     }
 
     protected override Task OnStartingAsync(WorkerStartingContext startingContext)
